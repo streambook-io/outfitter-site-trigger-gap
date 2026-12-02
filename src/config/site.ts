@@ -22,7 +22,10 @@ export const site = {
     season: "April through early September",
   },
   booking: {
-    url: "https://streambook.io/book/trigger-gap-outfitters",
+    // Every link to this address opens Streambook's booking pop-up on our own site
+    // (popupScript, loaded once in Layout.astro). Without the script it opens in a new tab.
+    url: "https://streambook.io/book/trigger-gap-outfitters?button=43a80fde-f5e3-4bf1-b950-285f7614224e",
+    popupScript: "https://streambook.io/embed/v1.js",
     platform: "Streambook",
   },
   social: {
